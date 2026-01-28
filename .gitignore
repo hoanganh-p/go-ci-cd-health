@@ -1,0 +1,9 @@
+# Binaries
+app
+app.exe
+*.exe
+*.dll
+
+# IDEs
+.vscode/
+.idea/
