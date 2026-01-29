@@ -12,8 +12,8 @@ func main() {
 	cfg := config.Load()
 
 	mux := http.NewServeMux()
-	mux.Handle("/health", handler.Health(cfg))
+	mux.Handle("/health", handler.Health())
 
-	log.Printf("Starting server on :%s (%s)", cfg.Port, cfg.Env)
+	log.Printf("Starting server on :%s (env: %s)", cfg.Port, cfg.Env)
 	log.Fatal(http.ListenAndServe(":"+cfg.Port, mux))
 }

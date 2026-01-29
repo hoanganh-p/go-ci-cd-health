@@ -1,3 +1,8 @@
 package version
 
-var Version = "v0.0.1"
+// These variables are set at build time via -ldflags
+var (
+	Version   = "dev"
+	Commit    = "none"
+	BuildTime = "unknown"
+)
