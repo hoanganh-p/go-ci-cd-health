@@ -10,7 +10,6 @@ import (
 )
 
 func TestHealthHandler(t *testing.T) {
-	// Giả lập dữ liệu version để test
 	version.Version = "v1.0.0"
 	version.Commit = "123456"
 
